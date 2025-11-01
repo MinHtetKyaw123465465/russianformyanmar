@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "793739013656",
+    "firebase_url": "https://russsiaapps-default-rtdb.firebaseio.com",
+    "project_id": "russsiaapps",
+    "storage_bucket": "russsiaapps.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:793739013656:android:b7baf5d85468bb2e31dd6d",
+        "android_client_info": {
+          "package_name": "com.moekaung.rummdictionary"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "793739013656-sml7f8g1au8q15n9m279tf69bmgpvl94.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAz3rG2kUFDOOGJB-QTqM9eldvEplJ9o1A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "793739013656-sml7f8g1au8q15n9m279tf69bmgpvl94.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

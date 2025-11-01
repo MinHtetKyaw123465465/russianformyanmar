@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "RU-MY Dictionary",
+    "slug": "RU-MYDictionary",
+    "version": "2.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "buildNumber": "3",
+      "config": {
+        "googleMobileAdsAppId": "ca-app-pub-3940256099942544~1458002511"
+      },
+      "bundleIdentifier": "com.moekaung.rummdictionary",
+      "googleServicesFile": "./GoogleService-Info.plist",
+      "supportsTablet": true
+    },
+    "android": {
+      "versionCode": 3,
+      "config": {
+        "googleMobileAdsAppId": "ca-app-pub-2472405866346270~4664187406"
+      },
+      "package": "com.moekaung.rummdictionary",
+      "googleServicesFile": "./google-services.json"
+    }
+  },
+  "assetBundlePatterns": ["assets/*"]
+}
